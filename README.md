@@ -120,7 +120,7 @@ AND (eventMessage CONTAINS "New output; format" OR eventMessage CONTAINS "AudioD
 
 ## 5. 安装与使用
 
-1. 获取应用：克隆本仓库后在项目目录运行 `./build.sh`（见 §6），生成 `dist/QQMusicRateSync.app`；或到 [Releases](../../releases) 下载 `QQMusicRateSync.app.zip` 解压。
+1. 获取应用：克隆本仓库后在项目目录运行 `./build.sh`（见 §6），生成 `dist/QQMusicRateSync.app`；或到 [Releases](https://github.com/farznstar/QQMusicRateSync/releases) 下载 `QQMusicRateSync-v1.0.1.zip` 解压。
 2. 把 `QQMusicRateSync.app` 拖进「应用程序」文件夹，双击打开（ad-hoc 签名；若被 Gatekeeper 拦，右键 → 打开）。
 3. 菜单栏出现波形图标；QQ 音乐播放时变成当前源采样率文字（如 `96k`、`192k`）。
 4. 点图标可看：
